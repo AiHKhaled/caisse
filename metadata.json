@@ -1,0 +1,5 @@
+{
+  "name": "Caisse Scolaire",
+  "description": "Une caisse enregistreuse pour les vendeurs de fournitures scolaires pour créer rapidement des transactions. Les utilisateurs peuvent ajouter des articles, ajuster les quantités et voir un total en temps réel.",
+  "requestFramePermissions": []
+}
